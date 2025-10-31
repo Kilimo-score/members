@@ -14,7 +14,7 @@ A machine learning-powered creditworthiness assessment platform for smallholder 
 - Victor bash- developer
 
 ## Quick Links
-- [Code Repository](https://github.com/Kilimo-score)
+- [Code Repository](https://github.com/Kilimo-score/Project-code)
 - [Technical Narrative](https://github.com/TeamName/project-docs/TECHNICAL_NARRATIVE.pdf.pdf)
 - [Slides (Download)](https://www.figma.com/deck/q8xv2c255ScB7orx8j6fNx/Kilimo-Score?node-id=5-1048&t=9mqcMYQQfabP4151-1)
 
